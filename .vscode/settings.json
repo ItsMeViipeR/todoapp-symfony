@@ -1,0 +1,4 @@
+// {
+//     "symfony-vscode.consolePath": "${workspaceFolder}/bin/console",
+//     "symfony-vscode.phpExecutablePath": "/opt/homebrew/bin/php"
+// }
